@@ -1,2 +1,2 @@
 # biom5350-seq-tools
-equence utilities for BIOM5350
+Sequence utilities for BIOM5350
